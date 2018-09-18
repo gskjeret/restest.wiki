@@ -3,9 +3,13 @@ Installer MySQL, nyeste versjon. https://dev.mysql.com/downloads/installer/
 Åpne MySQL Workbench
 Lag et skjema som heter djangobase (bruk GUI eller kjør CREATE SCHEMA `djangobase` ;)
 
-Fra ditt python-environment, kjør følgende kommandoer. Dette oppretter tabeller i skjemaet:
+Fra ditt python-environment, kjør følgende kommandoer. 
+Dette oppretter tabeller i skjemaet:
 py manage.py makemigrations
 py manage.py migrate
+
+Opprett superbruker, navn og passord admin
+py manage.py createsuperuser
 
 I MySQL Workbench, kjør scriptene
 database\databaselogikk.sql
