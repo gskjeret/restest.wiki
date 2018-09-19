@@ -20,7 +20,7 @@ Nå kan du starte backenden slik
 * cd resttest\restest\djangorest
 * py manage.py runserver
 
-Nå kan du åpne websiden med URL http://127.0.0.1:8000/home/home/
+Nå kan du åpne websiden med URL http://127.0.0.1:8000/home/home
 
 ---
 
