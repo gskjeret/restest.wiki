@@ -11,9 +11,10 @@ py manage.py migrate
 Opprett superbruker, navn og passord admin
 py manage.py createsuperuser
 
-I MySQL Workbench, kjør scriptene
-database\databaselogikk.sql
-database\testdata.sql
+I MySQL Workbench, kjør scriptene i rekkefølge:
+1. database\databaselogikk.sql
+2. database\testdata.sql
+3. database\create_views.sql
 
 Fra ditt python-environment, kjør følgende kommando, som installerer en plugin som er nødvendig for kommunikasjon med MySQL:
 pip install PyMySQL
