@@ -13,7 +13,7 @@ py manage.py createsuperuser
 I MySQL Workbench, kjør scriptene i rekkefølge:
 1. database\databaselogikk.sql
 2. database\testdata.sql
-3. database\create_views.sql
+3. database\create_extras.sql
 
 Fra ditt python-environment, kjør følgende kommando, som installerer en plugin som er nødvendig for kommunikasjon med MySQL:
 pip install PyMySQL
