@@ -1,6 +1,8 @@
 Installer MySQL, nyeste versjon. https://dev.mysql.com/downloads/installer/
 Åpne MySQL Workbench
 Lag et skjema som heter djangobase (bruk GUI eller kjør CREATE SCHEMA `djangobase` ;)
+Opprett en bruker Geir med passord Latte datte 25
+(Denne bør legges om til noe som er felles)
 
 Fra ditt python-environment, kjør følgende kommandoer. 
 Dette oppretter tabeller i skjemaet:
