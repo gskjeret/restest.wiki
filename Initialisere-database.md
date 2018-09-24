@@ -10,7 +10,7 @@ py manage.py migrate
 Opprett superbruker, navn og passord admin
 py manage.py createsuperuser
 
-I MySQL Workbench, kjør scriptene i rekkefølge:
+I MySQL Workbench, **SLÅ AV SAFEMODE **og kjør scriptene i rekkefølge. Husk at MySQL har autocommit.
 1. database\databaselogikk.sql
 2. database\testdata.sql
 3. database\create_extras.sql
