@@ -6,11 +6,11 @@ Opprett en bruker Geir med passord Latte datte 25
 
 Fra ditt python-environment, kjør følgende kommandoer. 
 Dette oppretter tabeller i skjemaet:
-py manage.py makemigrations
-py manage.py migrate
+- py manage.py makemigrations
+- py manage.py migrate
 
-Opprett superbruker, navn og passord admin
-py manage.py createsuperuser
+Opprett superbruker, navn og passord admin:
+- py manage.py createsuperuser
 
 I MySQL Workbench, **SLÅ AV SAFEMODE **og kjør scriptene i rekkefølge. Husk at MySQL har autocommit.
 1. database\databaselogikk.sql
