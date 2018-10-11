@@ -18,4 +18,4 @@ I MySQL Workbench, **SLÅ AV SAFEMODE **og kjør scriptene i rekkefølge. Husk a
 3. database\create_extras.sql
 
 Fra ditt python-environment, kjør følgende kommando, som installerer en plugin som er nødvendig for kommunikasjon med MySQL:
-pip install PyMySQL
+- pip install PyMySQL
